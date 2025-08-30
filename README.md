@@ -1,5 +1,3 @@
-:
-
 🎯 Mission: Map the World (or at least a few places) 🌍
 
 Embarked on a React + TypeScript adventure and emerged with a nifty map app!
